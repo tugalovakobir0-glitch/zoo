@@ -9,4 +9,7 @@ export class DogService {
   inroduce(): string {
     return 'My name is REX!';
   }
+  modifyDetail(): string {
+    return 'Successfully modified!';
+  }
 }
